@@ -4,7 +4,7 @@ Introduction
 Testing Your Code
 -----------------
 
-#How do you currently test code?#
+###How do you currently test code?###
 
 The most obvious means of testing PHP code is to save it to a file and browse to it in your
 web browser. If the output of the script seems correct then your test has
@@ -49,13 +49,13 @@ documentation is improved using a fluent Domain Specific
 Language. Consider the differences which make the second example
 below more clear and legible than the first example.
 
-#Example with PHPUnit#
+###Example with PHPUnit###
 
     <?php
     $logger = new Logger;
     $this->assertTrue($logger->hasFile());
 
-#Example with PHPSpec#
+###Example with PHPSpec###
 
     <?php
     $logger = new Logger;
@@ -89,7 +89,7 @@ This approach is where Test-Driven Development enters the fray, with the infamou
 Since PHPSpec is a Behaviour-Driven Development framework we'll replace
 this with a "Spec first!" cry.
 
-#Why Write Examples First?#
+###Why Write Examples First?###
 
 The reasoning behind writing examples first is really simple.
 
