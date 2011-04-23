@@ -3,6 +3,10 @@ PHPSpec
 
 **PHPSpec** is a A Behaviour-Driven Development Framework for PHP.
 
+Table of Contents
+-----------------
+* [[Introduction]]
+
 What is PHPSpec
 ---------------
 
