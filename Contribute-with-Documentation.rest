@@ -1,3 +1,5 @@
+To properly see this page and all that is here written please click on edit first. Else rst will not be properly rendered by github.
+
 Contribute!
 ===========
 
