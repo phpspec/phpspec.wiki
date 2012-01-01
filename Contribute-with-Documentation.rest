@@ -14,7 +14,10 @@ We use sphinx and some custom styling to have offline/online documentation and a
 Setting things up
 -----------------
 
-You will need to install sphinx for that just follow the instructions `elsewhere <http://symfony.com/doc/current/contributing/documentation/format.html>`_.
+I follow the instructions from this `link <http://symfony.com/doc/current/contributing/documentation/format.html>`_.
+
+But, basically it means
+Install with ``$ sudo easy_install -U Sphinx``
 
 How to contribute
 -----------------
