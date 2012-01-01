@@ -16,8 +16,8 @@ Setting things up
 
 I follow the instructions from this `link <http://symfony.com/doc/current/contributing/documentation/format.html>`_.
 
-But, basically it means
-Install with ``$ sudo easy_install -U Sphinx``
+But, basically it means: install with:
+``$ sudo easy_install -U Sphinx``
 
 How to contribute
 -----------------
