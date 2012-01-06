@@ -6,6 +6,7 @@ PHPSpec
 Table of Contents
 -----------------
 * [[Introduction]]
+* [[Development Environment]]
 
 What is PHPSpec
 ---------------
