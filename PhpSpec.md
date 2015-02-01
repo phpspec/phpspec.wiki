@@ -1,0 +1,1 @@
+If you are looking for the documentation for PhpSpec, this is online at [phpspec.net](http://phpspec.net)
