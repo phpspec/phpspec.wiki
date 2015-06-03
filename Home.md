@@ -29,11 +29,6 @@ A new version is released when one of the following conditions is met:
 
 Whether a released version is a `major`, `minor` or `patch` version number is determined by the versioning policy.
 
-### Current roadmap
-
-* **2.2.0** - Expected Feb-Apr 2015. 
-* **3.0.0** - 2016 at the earliest.
-
 ## Versioning policy
 
 It is a goal of the project to at some point adopt [Semantic Versioning](http://semver.org) from version `3.0.0` and if possible sooner, however at the present time there are areas of the internal codebase that **may** be refactored in non-Backwardly Compatible ways during the `2.x.x` series.
