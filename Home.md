@@ -51,8 +51,6 @@ Version | PHP      | Symfony    | Released | Bug fix  | EOL
 
 As of version 3.0, PhpSpec will use pure [Semantic Versioning](http://semver.org).
 
-It is a goal of the project to at some point adopt [Semantic Versioning](http://semver.org) from version `3.0.0` and if possible sooner, however at the present time there are areas of the internal codebase that **may** be refactored in non-Backwardly Compatible ways
-
 During the `2.x` series there are areas of the internal codebase that **may** be refactored in non-Backwardly Compatible ways (see below). 
 
 ### Consequences for contributors
