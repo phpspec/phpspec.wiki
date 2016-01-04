@@ -57,7 +57,7 @@ During the `2.x` series there are areas of the internal codebase that **may** be
 
 To introduce a change that will eventually lead to a Bc break you must:
 
-* Define new types rather than changing existing ones
+* Define new types rather than changing the contract of existing ones
 * Mark the old types as `@deprecated`
 * Provide a compatibility layer to support the usage of the older APIs
 
