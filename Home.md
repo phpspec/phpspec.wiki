@@ -16,7 +16,7 @@ If there is a release in the near future, pull requests may be assigned the mile
 
 * We officially support PSR-2
 * New classes should, in most cases, be declared `final` (this has not been upheld in the past but is the policy going forwards)
-* Interfaces currently should be named `*Interface` for consistency but this may change in a future major release. To facilitate this, concrete classes should not be named the same as the interface they implement; try and find a more specific name for the concrete implementation.
+* Interfaces currently were named `*Interface` in `2.x` but this suffix should be dropped for `3.x`
 
 ## Release process
 
