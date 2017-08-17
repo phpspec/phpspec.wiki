@@ -16,7 +16,7 @@ If there is a release in the near future, pull requests may be assigned the mile
 
 * We officially support PSR-2
 * New classes should, in most cases, be declared `final` (this has not been upheld in the past but is the policy going forwards)
-* Interfaces currently were named `*Interface` in `2.x` but this suffix should be dropped for `3.x`
+* Interfaces currently were named `*Interface` in `2.x` but this suffix was dropped from `3.0` onwards
 
 ## Release process
 
@@ -51,9 +51,7 @@ Version | PHP      | HHVM      | Symfony    | Released | Bug fix  | EOL
 
 ## Versioning policy
 
-As of version 3.0, PhpSpec will use pure [Semantic Versioning](http://semver.org).
-
-During the `2.x` series there are areas of the internal codebase that **may** be refactored in non-Backwardly Compatible ways (see below). 
+As of version 3.0, PhpSpec uses pure [Semantic Versioning](http://semver.org).
 
 ### Consequences for contributors
 
@@ -63,30 +61,4 @@ To introduce a change that will eventually lead to a Bc break you must:
 * Mark the old types as `@deprecated`
 * Provide a compatibility layer to support the usage of the older APIs
 
-Only if this is considered impossible is a BC break allowed in 2.x.
-
-### When are internal API breaks allowed?
-
-The following conditions have to be met for a Minor version to have internal API breaks
-
-1. The change must introduce a clear design improvement and clear benefits for maintainability in future
-2. A compatibility layer must have been considered but have introduced too much complexity to reasonably be implemented.
-3. Known extensions (specifically those linked in the PhpSpec documentation) must have been surveyed for usage.
-
-### Consequences for users using 2.x
-
-When including PhpSpec in your projects you should be able to upgrade between minor versions with no incompatibility issues between your specs and newer versions of PhpSpec.  
-
-This translates to a composer versioning something like `~2.1`.
-
-You may find when a new version of PhpSpec is released that you cannot use it yet because one of your extensions has not been tested against it. In these instances you can help by notifying the extension maintainers, or even testing it yourself with the new version.
-
-### Consequences for extension authors using 2.x
-
-Because changes inside minor patches are not planned to happen regularly, there is a very high chance extensions will continue working between minor releases.
-
-However, because these breaks *may* happen you should only tag up to the next minor version.
-
-This translates to a composer versioning something like '~2.1,<2.2'.
-
-Once a new version of PhpSpec is released you can test your extension and update the dependencies.
+In future we may consider triggering deprecation warnings, but this is not currently the case.
