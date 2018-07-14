@@ -39,16 +39,22 @@ After End of Life, the major version of PhpSpec will no longer be supported at a
 
 This does not mean existing test suites will stop running.
 
-### Roadmap
+### EOL versions
 
 Version | PHP      | HHVM      | Symfony    | Released | Bug fix  | EOL
 --------|----------|-----------|------------|----------|----------|---------
 2.x     | 5.3.3+   | 3.6       | 2.1+       | mid 2014 | mid 2016 | mid 2017
 3.x     | 5.6, 7.0 | 3.9, 3.12 | 2.7+, 3.0+ | mid 2016 | mid 2017 | mid 2018
-4.x     | 7.0+     | N/A       | 3.2+, 4.0+ | mid 2017 | mid 2018 | mid 2019
-5.x     | 7.1+     | N/A       | 3.3+, 4.0+ | mid 2018 | mid 2019 | mid 2020
 
-* HHVM support was dropped from 4.0.0
+### Roadmap
+
+Version | PHP      | Symfony    | Released | Bug fix  | EOL
+--------|----------|------------|----------|----------|---------
+4.x     | 7.0+     | 3.2+, 4.0+ | mid 2017 | mid 2018 | mid 2019
+5.x     | 7.1+     | 3.3+, 4.0+ | mid 2018 | mid 2019 | mid 2020
+6.x     | 7.2+     | 3.4+, 4.0+ | mid 2019 | mid 2020 | mid 2021
+
+(HHVM support was dropped since 4.0.0)
 
 ## Versioning policy
 
@@ -56,7 +62,7 @@ As of version 3.0, PhpSpec uses pure [Semantic Versioning](http://semver.org).
 
 ### Consequences for contributors
 
-To introduce a change that will eventually lead to a Bc break you must:
+To introduce a change that will eventually lead to a BC break you must:
 
 * Define new types rather than changing the contract of existing ones
 * Mark the old types as `@deprecated`
