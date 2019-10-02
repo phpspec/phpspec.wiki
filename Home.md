@@ -41,18 +41,18 @@ This does not mean existing test suites will stop running.
 
 ### EOL versions
 
-Version | PHP      | HHVM      | Symfony    | Released | Bug fix  | EOL
---------|----------|-----------|------------|----------|----------|---------
-2.x     | 5.3.3+   | 3.6       | 2.1+       | mid 2014 | mid 2016 | mid 2017
-3.x     | 5.6, 7.0 | 3.9, 3.12 | 2.7+, 3.0+ | mid 2016 | mid 2017 | mid 2018
+Version | PHP      | HHVM       | Symfony    | Released | Bug fix  | EOL
+--------|----------|------------|------------|----------|----------|---------
+2.x     | 5.3.3+   | 3.6        | 2.1+       | mid 2014 | mid 2016 | mid 2017
+3.x     | 5.6, 7.0 | 3.9, 3.12  | 2.7+, 3.0+ | mid 2016 | mid 2017 | mid 2018
+4.x     | 7.0+     | 3.2+, 4.0+ | mid 2017   | mid 2017 | mid 2018 | late 2019
 
 ### Roadmap
 
-Version | PHP      | Symfony    | Released | Bug fix  | EOL
---------|----------|------------|----------|----------|---------
-4.x     | 7.0+     | 3.2+, 4.0+ | mid 2017 | mid 2018 | mid 2019
-5.x     | 7.1+     | 3.4+, 4.0+ | mid 2018 | mid 2019 | mid 2020
-6.x     | 7.2+     | 3.4+, 4.0+ | mid 2019 | mid 2020 | mid 2021
+Version | PHP      | Symfony    | Released  | Bug fix    | EOL
+--------|----------|------------|-----------|------------|---------
+5.x     | 7.1+     | 3.4+, 4.0+ | mid 2018  | late 2019  | late 2020
+6.x     | 7.2+     | 3.4+, 4.0+ | late 2019 | late 2020  | late 2021
 
 (HHVM support was dropped since 4.0.0)
 
