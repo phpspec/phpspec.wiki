@@ -54,6 +54,7 @@ Version | PHP      | Symfony    | Released  | Bug fix    | EOL
 5.x     | 7.1+     | 3.4+, 4.0+ | mid 2018  | late 2019  | late 2020
 6.x     | 7.2+     | 3.4+, 4.0+ | late 2019 | mid 2020   | mid 2021
 7.x     | 7.3+     | 3.4+, 4.4+, 5.0+ | mid 2020  | mid 2021   | mid 2022
+8.x.    | 7.4+.    | 4.4+, 5.0+ | mid 2021 | mid 2022 | mid 2023
 
 (HHVM support was dropped since 4.0.0)
 
