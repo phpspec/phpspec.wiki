@@ -20,7 +20,7 @@ If there is a release in the near future, pull requests may be assigned the mile
 
 ## Release process
 
-A major release of PhpSpec will occur in the middle of each year (ostensibly June, but may vary). At this point the following will occur:
+A major release of PhpSpec will occur roughly once per year. At this point the following will occur:
 
 * Backward Compatibility is not maintained - this means extensions will need to be updated and some user specs may need to be rewritten.
 * Minimum PHP version will be updated to reflect the [current Actively Supported](http://php.net/supported-versions.php) versions.
@@ -39,22 +39,14 @@ After End of Life, the major version of PhpSpec will no longer be supported at a
 
 This does not mean existing test suites will stop running.
 
-### EOL versions
-
-Version | PHP      | HHVM       | Symfony    | Released | Bug fix  | EOL
---------|----------|------------|------------|----------|----------|---------
-2.x     | 5.3.3+   | 3.6        | 2.1+       | mid 2014 | mid 2016 | mid 2017
-3.x     | 5.6, 7.0 | 3.9, 3.12  | 2.7+, 3.0+ | mid 2016 | mid 2017 | mid 2018
-4.x     | 7.0+     | 3.2+, 4.0+ | mid 2017   | mid 2017 | mid 2018 | late 2019
-
 ### Roadmap
 
-Version | PHP      | Symfony    | Released  | Bug fix    | EOL
---------|----------|------------|-----------|------------|---------
-5.x     | 7.1+     | 3.4+, 4.0+ | mid 2018  | late 2019  | late 2020
-6.x     | 7.2+     | 3.4+, 4.0+ | late 2019 | mid 2020   | mid 2021
-7.x     | 7.3+     | 3.4+, 4.4+, 5.0+ | mid 2020  | mid 2021   | mid 2022
-8.x.    | 7.4+.    | 4.4+, 5.0+ | mid 2021 | mid 2022 | mid 2023
+Version | PHP      | Symfony          | Released        | Bug fix    | EOL
+--------|----------|------------------|-----------------|------------|------------
+6.x     | 7.2+     | 3.4+, 4.0+       | late 2019       | mid 2020   | early 2022
+7.x     | 7.3+     | 3.4+, 4.4+, 5.0+ | mid 2020        | early 2022 | mid 2023
+8.x     | 8.0+.    | 5.4+, 6.0+       | early 2022      | mid 2022   | mid 2024
+9.x     | 8.1+.    | 5.4+, 6.0+       | mid 2023        | mid 2024   | mid 2025
 
 (HHVM support was dropped since 4.0.0)
 
