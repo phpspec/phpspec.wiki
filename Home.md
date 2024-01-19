@@ -43,10 +43,10 @@ This does not mean existing test suites will stop running.
 
 Version | PHP      | Symfony          | Release         | Bug fix    | EOL
 --------|----------|------------------|-----------------|------------|------------
-6.x     | 7.2+     | 3.4+, 4.0+       | late 2019       | mid 2020   | mid 2023
-7.x     | 7.3+     | 3.4+, 4.4+, 5.0+ | mid 2020        | mid 2023   | mid 2024
-8.x     | 8.0+.    | 5.4+, 6.0+       | mid 2023        | mid 2024   | mid 2024
-9.x     | 8.1+.    | 5.4+, 6.0+       | mid 2024        | mid 2025   | mid 2026
+6.x     | 7.2+     | 3.4+, 4.0+       | late 2019       | mid 2020   | early 2024
+7.x     | 7.3+     | 3.4+, 4.4+, 5.0+ | mid 2020        | early 2024 | early 2025
+8.x     | 8.2+.    | 5.4+, 6.0+, 7.0+ | early 2024      | early 2025 | early 2026
+9.x     | 8.1+.    | 6.4+, 7.0+       | early 2025      | early 2026 | early 2027
 
 (HHVM support was dropped since 4.0.0)
 
